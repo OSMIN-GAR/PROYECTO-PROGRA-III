@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c//**)",
+      "PowerShell($mvn = \"C:\\\\Users\\\\osmin\\\\PROYECTO_PROGRA\\\\apache-maven-3.9.16\\\\bin\\\\mvn.cmd\"; & $mvn --version 2>&1)",
+      "PowerShell($mvn = \"C:\\\\Users\\\\osmin\\\\PROYECTO_PROGRA\\\\apache-maven-3.9.16\\\\bin\\\\mvn.cmd\"; Set-Location \"C:\\\\Users\\\\osmin\\\\PROYECTO_PROGRA\\\\backend\"; & $mvn compile 2>&1 | Select-Object -Last 40)",
+      "PowerShell($mvn = \"C:\\\\Users\\\\osmin\\\\PROYECTO_PROGRA\\\\apache-maven-3.9.16\\\\bin\\\\mvn.cmd\"; Set-Location \"C:\\\\Users\\\\osmin\\\\PROYECTO_PROGRA\\\\backend\"; & $mvn spring-boot:run 2>&1 | Select-Object -Last 60)",
+      "PowerShell(netstat -ano)",
+      "PowerShell(Get-Service | Where-Object { $_.Status -eq \"Running\" } | Select-Object DisplayName, Name | Sort-Object DisplayName)",
+      "Read(//c/Program Files/**)",
+      "PowerShell(Get-ChildItem \"$env:APPDATA\\\\MySQL\" -ErrorAction SilentlyContinue | Select-Object Name; Get-ChildItem \"C:\\\\ProgramData\\\\MySQL\" -ErrorAction SilentlyContinue | Select-Object Name)",
+      "PowerShell($url = \"https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-community-8.0.40.0.msi\"; $dest = \"$env:USERPROFILE\\\\Downloads\\\\mysql-installer.msi\"; Write-Host \"Descargando MySQL Installer \\(~450MB\\)...\"; Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing; Write-Host \"Descargado en: $dest\")",
+      "PowerShell(winget search \"MySQL Server\" 2>&1)",
+      "PowerShell(winget search \"MariaDB\" 2>&1)"
+    ]
+  }
+}

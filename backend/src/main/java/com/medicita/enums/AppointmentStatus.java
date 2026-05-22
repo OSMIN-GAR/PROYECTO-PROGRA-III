@@ -1,0 +1,9 @@
+package com.medicita.enums;
+
+public enum AppointmentStatus {
+    PENDING,
+    CONFIRMED,
+    CANCELLED,
+    COMPLETED,
+    RESCHEDULED
+}
